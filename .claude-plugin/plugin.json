@@ -1,0 +1,13 @@
+{
+  "name": "aide-memory",
+  "description": "Persistent memory layer for AI coding agents — your agent remembers what you taught it. Path-scoped, layered, auto-captured-and-recalled memory with git as the team-sync substrate.",
+  "version": "0.6.2",
+  "author": {
+    "name": "aide-memory",
+    "url": "https://aide-memory.com"
+  },
+  "homepage": "https://aide-memory.com",
+  "repository": "https://github.com/aide-memory/aide-memory-claude-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["ai", "memory", "coding-agent", "mcp", "claude", "context"]
+}
