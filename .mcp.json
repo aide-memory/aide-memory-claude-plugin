@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aide-memory": {
+      "command": "npx",
+      "args": ["-y", "-p", "aide-memory", "aide-memory-mcp", "${CLAUDE_PROJECT_DIR}"]
+    }
+  }
+}

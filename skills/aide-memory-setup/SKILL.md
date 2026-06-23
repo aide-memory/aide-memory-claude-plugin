@@ -1,22 +1,22 @@
 ---
-description: Install and enable aide-memory (persistent cross-session memory) in this project. Use when the user wants their agent to remember preferences, decisions, and area knowledge across sessions, or asks to set up aide-memory.
+description: Finish enabling aide-memory by installing its automatic capture/recall hooks. Use when the user wants their agent to remember preferences, decisions, and area knowledge across sessions, or asks to set up aide-memory. The MCP tools are already provided by this plugin; this adds the hooks.
 ---
 
-# Set up aide-memory
+# Enable aide-memory's hooks
 
-aide-memory is a persistent, path-scoped memory layer for AI coding agents. To enable it in this project:
+This plugin already provides aide-memory's MCP server — the 7 tools (`aide_recall`, `aide_remember`, `aide_update`, `aide_forget`, `aide_search`, `aide_memories`, `aide_import`) work as soon as the plugin is installed. To add the **automatic** capture/recall hooks, run:
 
-1. Install it globally (Node.js 18+ required):
+1. Install the CLI globally (Node.js 18+):
    ```bash
    npm install -g aide-memory
    ```
-2. Initialize it in the project root:
+2. Initialize hooks + rules + config. The plugin already wires the MCP server, so skip it with `--no-mcp`:
    ```bash
-   aide-memory init
+   aide-memory init --no-mcp
    ```
-   This wires the aide-memory MCP server into `.mcp.json`, installs the six lifecycle hooks into `.claude/settings.json`, and writes the rules file at `.claude/rules/aide-memory.md`.
-3. Start a fresh Claude Code session so the MCP server and hooks register.
+   This installs the six lifecycle hooks into `.claude/settings.json` and writes the rules at `.claude/rules/aide-memory.md`.
+3. Start a fresh Claude Code session so the hooks register.
 
-After setup the agent has 7 MCP tools (`aide_recall`, `aide_remember`, `aide_update`, `aide_forget`, `aide_search`, `aide_memories`, `aide_import`) and 6 hooks that automatically nudge recall before you touch a file and prompt remember when you correct the agent — scoped to the files being worked on. Memories are JSON files under `.aide/memories/`, so `git push` / `git pull` is the team-sync path. Personal preferences stay gitignored; shared memories travel with the repo.
+After this you have the 7 MCP tools (from the plugin) plus the 6 hooks (from init), scoped to the files you touch. Memories are JSON files under `.aide/memories/`, so `git push` / `git pull` is the team-sync path. The same store is shared across Claude Code, Cursor, and Devin.
 
 Full docs: https://aide-memory.com/docs

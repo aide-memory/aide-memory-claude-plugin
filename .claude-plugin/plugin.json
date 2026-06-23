@@ -1,7 +1,7 @@
 {
   "name": "aide-memory",
-  "description": "Persistent memory layer for AI coding agents — your agent remembers what you taught it. Path-scoped, layered, auto-captured-and-recalled memory with git as the team-sync substrate.",
-  "version": "0.6.2",
+  "description": "Persistent, path-scoped memory for AI coding agents. The MCP server (7 tools) loads on install; the aide-memory-setup skill adds the 6 auto-capture/recall hooks via `aide-memory init --no-mcp`.",
+  "version": "0.6.4",
   "author": {
     "name": "aide-memory",
     "url": "https://aide-memory.com"

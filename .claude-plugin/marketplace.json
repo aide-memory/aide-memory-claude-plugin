@@ -10,7 +10,7 @@
       "name": "aide-memory",
       "source": ".",
       "description": "Persistent, path-scoped memory for AI coding agents. Ships an onboarding skill that installs aide-memory (MCP server + 6 hooks + rules) via `aide-memory init`.",
-      "version": "0.6.2",
+      "version": "0.6.4",
       "homepage": "https://aide-memory.com",
       "repository": "https://github.com/aide-memory/aide-memory-claude-plugin",
       "license": "SEE LICENSE IN LICENSE",
